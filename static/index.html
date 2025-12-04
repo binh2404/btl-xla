@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nâng Cao Chất Lượng Ảnh bằng AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Nâng Cao Chất Lượng Ảnh bằng AI</h1>
+            <p class="subtitle">Sử dụng công nghệ Real-ESRGAN để nâng cao độ phân giải và chất lượng ảnh</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <h3>Kéo thả ảnh vào đây hoặc click để chọn</h3>
+                        <p>Hỗ trợ: JPG, PNG, WEBP (Tối đa 10MB)</p>
+                        <input type="file" id="fileInput" accept="image/*" hidden>
+                    </div>
+                </div>
+
+                <div class="preview-section" id="previewSection" style="display: none;">
+                    <div class="preview-container">
+                        <div class="preview-box">
+                            <h3>Ảnh Gốc</h3>
+                            <div class="image-wrapper">
+                                <img id="originalImage" alt="Ảnh gốc">
+                            </div>
+                            <p class="image-info" id="originalInfo"></p>
+                        </div>
+                        <div class="preview-box">
+                            <h3>Ảnh Đã Nâng Cao</h3>
+                            <div class="image-wrapper">
+                                <div class="loading" id="loading" style="display: none;">
+                                    <div class="spinner"></div>
+                                    <p>Đang xử lý...</p>
+                                </div>
+                                <img id="enhancedImage" alt="Ảnh đã nâng cao" style="display: none;">
+                            </div>
+                            <p class="image-info" id="enhancedInfo"></p>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="btn btn-secondary" id="resetBtn">Chọn Ảnh Khác</button>
+                        <button class="btn btn-primary" id="enhanceBtn">Nâng Cao Ảnh</button>
+                        <button class="btn btn-success" id="downloadBtn" style="display: none;">Tải Xuống</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2>📋 Hướng Dẫn Sử Dụng</h2>
+                <ol>
+                    <li>Chọn hoặc kéo thả ảnh vào vùng upload</li>
+                    <li>Xem preview ảnh gốc</li>
+                    <li>Nhấn nút "Nâng Cao Ảnh" để bắt đầu xử lý</li>
+                    <li>Chờ quá trình xử lý hoàn tất (có thể mất vài giây)</li>
+                    <li>Tải xuống ảnh đã được nâng cao chất lượng</li>
+                </ol>
+
+                <h2>🔧 Tính Năng</h2>
+                <ul>
+                    <li>✅ Nâng cao độ phân giải lên 2-4 lần</li>
+                    <li>✅ Cải thiện độ sắc nét và chi tiết</li>
+                    <li>✅ Giảm nhiễu và làm mịn ảnh</li>
+                    <li>✅ Hỗ trợ nhiều định dạng ảnh</li>
+                    <li>✅ Xử lý nhanh chóng với AI</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Real-ESRGAN AI Technology</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
